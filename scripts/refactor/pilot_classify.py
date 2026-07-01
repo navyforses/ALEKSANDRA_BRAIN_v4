@@ -108,7 +108,6 @@ def deterministic_suggest(
     `SKIP` is the deterministic fallback when no rule fires — Day 6
     escalates SKIP edges to the LLM fallback (budget-capped).
     """
-    src = source or ""
     tgt = target or ""
     mechanism_text = (props or {}).get("mechanism") or ""
     # Many Phase 2 facts kept the human-readable claim in `fact` or `summary`.

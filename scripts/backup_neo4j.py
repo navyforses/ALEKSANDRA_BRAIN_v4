@@ -167,11 +167,11 @@ def main() -> int:
         )
         manifest_path.write_text(manifest_text, encoding="utf-8")
 
-        print(f"\n[ok] export complete")
+        print("\n[ok] export complete")
         print(f"  Snapshot:  {snapshot_path}  ({snapshot_path.stat().st_size} bytes)")
         print(f"  Manifest:  {manifest_path}")
-        print(f"\nNext: review counts above match expected Phase 2/2.5 state")
-        print(f"      then proceed to Phase 7.1 Day 3 (apply migration 017)")
+        print("\nNext: review counts above match expected Phase 2/2.5 state")
+        print("      then proceed to Phase 7.1 Day 3 (apply migration 017)")
         return 0
     except Exception as e:
         print(f"[FAIL] {type(e).__name__}: {e}", file=sys.stderr)
