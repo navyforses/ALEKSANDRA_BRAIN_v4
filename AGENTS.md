@@ -99,3 +99,5 @@ Edit/Write-მდე გაატარე GSD command-ში: `/gsd-quick` (პ
 > ⚠️ **GSD caveat:** `/gsd-docs-update` ისტორიულად პირდაპირ `CLAUDE.md`-ში წერდა (GSD markers).
 > ახლა `CLAUDE.md` = `@AGENTS.md` import. თუ docs-update-ს გაუშვებ, შეამოწმე რომ import-ი არ გადააწერა;
 > canonical content აქ, `AGENTS.md`-ში დაარედაქტირე.
+
+## Imported Claude Cowork project instructions
